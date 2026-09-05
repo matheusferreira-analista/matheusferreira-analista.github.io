@@ -1,0 +1,381 @@
+/* ==========================================================================
+   ALPHA CODE - ESTILOS GERAIS E VARIÁVEIS (DARK TECH)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --color-primary: #00BFFF;      /* Azul Elétrico de Destaque */
+    --color-secondary: #009ACD;    /* Azul Intermediário */
+    --color-bg-dark: rgba(10, 17, 30, 0.85); /* Fundo dos cards translúcido */
+    --color-text-main: #FFFFFF;   /* Texto Branco para contraste no escuro */
+    --color-text-sec: #B0C4DE;    /* Azul claro acinzentado para subtítulos */
+    --color-white: #FFFFFF;
+    --transition: all 0.3s ease-in-out;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo com Imagem de Fundo Clara e Visível (Overlay Escuro Suave) */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-text-main);
+    line-height: 1.6;
+    /* Gradiente escuro bem suave (0.5) para a imagem de fundo aparecer de verdade */
+    background-image: linear-gradient(rgba(5, 10, 20, 0.6), rgba(5, 10, 20, 0.6)), url('fundo-tech.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================================================== */
+header {
+    background-color: rgba(10, 17, 30, 0.95);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#btn-mobile {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: var(--color-white);
+}
+
+nav a:hover {
+    color: var(--color-primary);
+}
+
+/* ==========================================================================
+   SEÇÕES GERAIS E EFEITO VIDRO (GLASSMORPHISM)
+   ========================================================================== */
+section {
+    padding: 120px 50px 100px;
+}
+
+h2 {
+    font-size: 36px;
+    color: var(--color-primary);
+    margin-bottom: 50px;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+#hero {
+    background-color: transparent;
+    padding: 220px 50px 120px;
+    text-align: center;
+}
+
+#hero h1 {
+    font-size: 42px;
+    color: var(--color-white);
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+#hero p {
+    font-size: 18px;
+    color: var(--color-text-sec);
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.btn-cta {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: var(--color-primary);
+    color: #000;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-cta:hover {
+    background-color: var(--color-white);
+}
+
+/* Seções com fundo translúcido para destacar a imagem atrás */
+#sobre, #servicos, #portfolio, #contato {
+    background-color: rgba(10, 17, 30, 0.75);
+    backdrop-filter: blur(6px); /* Efeito de desfoque moderno */
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#sobre p {
+    font-size: 16px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--color-text-sec);
+}
+
+#servicos ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#servicos li {
+    background-color: rgba(20, 30, 50, 0.8);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 191, 255, 0.2);
+}
+
+#servicos h3 {
+    font-size: 18px;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+#servicos p {
+    font-size: 14px;
+    color: var(--color-text-sec);
+}
+
+/* Cases de Sucesso */
+.cases-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.case-card {
+    background-color: rgba(20, 30, 50, 0.85);
+    border: 1px solid rgba(0, 191, 255, 0.3);
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.tag-categoria {
+    background-color: var(--color-primary);
+    color: #000;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.case-info h3 {
+    font-size: 24px;
+    color: var(--color-white);
+    margin-bottom: 20px;
+}
+
+.case-info p {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: var(--color-text-sec);
+}
+
+.case-info strong {
+    color: var(--color-white);
+}
+
+.tecnologias {
+    margin: 25px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tecnologias span {
+    background-color: rgba(0, 191, 255, 0.15);
+    color: var(--color-primary);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    border: 1px solid rgba(0, 191, 255, 0.3);
+}
+
+.btn-case {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.btn-case:hover {
+    background-color: var(--color-primary);
+    color: #000;
+}
+
+/* Formulário de Contato */
+#contato form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(20, 30, 50, 0.85);
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 191, 255, 0.3);
+}
+
+#contato label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+#contato input,
+#contato textarea {
+    padding: 15px;
+    margin-bottom: 25px;
+    background-color: rgba(5, 10, 20, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    color: var(--color-white);
+    font-family: inherit;
+}
+
+#contato textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+#contato button {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: var(--color-primary);
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#contato button:hover {
+    background-color: var(--color-white);
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+footer {
+    background-color: rgba(5, 10, 20, 0.95);
+    color: var(--color-text-sec);
+    padding: 40px 50px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    #btn-mobile {
+        display: block; 
+    }
+
+    #nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(10, 17, 30, 0.98);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    #nav-menu.ativo {
+        display: block; 
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    nav a {
+        display: block;
+        padding: 20px;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        font-size: 16px;
+    }
+
+    #hero {
+        padding: 160px 20px 80px;
+    }
+
+    #hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 80px 20px;
+    }
+}
