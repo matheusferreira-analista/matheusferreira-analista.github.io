@@ -19,6 +19,7 @@
                 <li><a href="#sobre">Sobre Nós</a></li>
                 <li><a href="#servicos">Serviços</a></li>
                 <li><a href="#portfolio">Cases de Sucesso</a></li>
+                <li><a href="#alpha-garage">Alpha Garage</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
@@ -29,7 +30,10 @@
         <section id="hero">
             <h1>Transformando gargalos operacionais em software de alta performance</h1>
             <p>Desenvolvemos automações e plataformas robustas que reduzem custos operacionais, mitigam erros humanos e entregam dados precisos em tempo real para a sua tomada de decisão.</p>
-            <a href="#contato" class="btn-cta">Fale com um Desenvolvedor</a>
+            <div class="hero-actions">
+                <a href="#alpha-garage" class="btn-cta">Conhecer o Alpha Garage</a>
+                <a href="#contato" class="btn-case">Fale com um Desenvolvedor</a>
+            </div>
         </section>
 
         <!-- SEÇÃO SOBRE NÓS -->
@@ -47,8 +51,8 @@
                     <p>Eliminamos o desperdício de tempo e os erros humanos da sua operação. Desenvolvemos fluxos automatizados de gestão — desde o controle rigoroso de inventário até rotinas operacionais — garantindo eficiência, redução drástica de custos e segurança absoluta para a sua cadeia produtiva.</p>
                 </li>
                 <li>
-                    <h3>Sistemas Web Customizados</h3>
-                    <p>Esqueça soluções de prateleira que limitam o seu crescimento. Projetamos e desenvolvemos plataformas web sob medida, com arquitetura escalável e alta performance. Entregamos o software exato que a sua empresa exige para funcionar sem gargalos e com total controle.</p>
+                    <h3>Sistemas Web e Desktop Customizados</h3>
+                    <p>Esqueça soluções de prateleira que limitam o seu crescimento. Projetamos e desenvolvemos plataformas web e aplicações desktop nativas de alta performance, com operação em rede local e atualização automatizada em nuvem.</p>
                 </li>
                 <li>
                     <h3>Inteligência de Negócios (BI)</h3>
@@ -62,6 +66,27 @@
             <h2>O que já construímos</h2>
             
             <div class="cases-container">
+                <!-- CASE 1: ALPHA GARAGE -->
+                <article class="case-card">
+                    <div class="case-info">
+                        <span class="tag-categoria">ERP Automotivo • Engenharia Desktop & Fiscal</span>
+                        <h3>Alpha Garage - Gestão Inteligente para Oficinas Automotivas</h3>
+                        <p><strong>O Desafio:</strong> Oficinas mecânicas e auto centers sofriam com sistemas web lentos, perda de margem por falta de baixa automática de peças nas Ordens de Serviço (OS) e retrabalho fiscal na conferência de notas de fornecedores.</p>
+                        <p><strong>A Solução:</strong> Aplicação desktop nativa para Windows desenvolvida em arquitetura cliente-servidor de alta velocidade. Integra fluxo completo de OS com histórico por placa e envio de orçamento via WhatsApp, entrada automática de estoque por XML, controle financeiro com apuração de lucro real, Manifesto SEFAZ multi-loja e atualizador próprio em nuvem (<strong>Alpha Smart</strong>).</p>
+                        
+                        <div class="tecnologias">
+                            <span>Python & FastAPI</span>
+                            <span>PostgreSQL</span>
+                            <span>React & Electron</span>
+                            <span>SEFAZ NF-e / XML</span>
+                            <span>Alpha Smart Updater</span>
+                        </div>
+                        
+                        <a href="#alpha-garage" class="btn-case">Ver Planos e Licenciamento</a>
+                    </div>
+                </article>
+
+                <!-- CASE 2: SMARTDOC VALIDATOR -->
                 <article class="case-card">
                     <div class="case-info">
                         <span class="tag-categoria">Automação & Processamento de Dados</span>
@@ -78,6 +103,103 @@
                         
                         <a href="https://github.com/matheusferreira-analista/smart-doc-validator" target="_blank" class="btn-case">Ver Repositório Técnico</a>
                     </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SEÇÃO COMERCIAL: ALPHA GARAGE -->
+        <section id="alpha-garage">
+            <div class="produto-header">
+                <span class="tag-categoria">Software Oficial Alpha Code</span>
+                <h2>Alpha Garage — Planos para sua Oficina</h2>
+                <p>Instalação rápida no Windows, banco de dados local de alta performance sem depender de internet para atender no balcão e atualizações automáticas via <strong>Alpha Smart</strong>.</p>
+            </div>
+
+            <div class="planos-grid">
+                <!-- PLANO BRONZE -->
+                <article class="plano-card">
+                    <div class="plano-topo">
+                        <div class="plano-titulo-linha">
+                            <h3>Plano Bronze</h3>
+                            <span class="badge-terminal">1 Terminal</span>
+                        </div>
+                        <p class="plano-desc">Ideal para oficinas compactas e centros automotivos com operação concentrada em um único computador.</p>
+                        <div class="plano-preco">
+                            <span class="valor">R$ 149,90</span>
+                            <span class="periodo">/mês</span>
+                        </div>
+                    </div>
+
+                    <ul class="plano-lista">
+                        <li>✓ <strong>1 computador</strong> (Instalação local)</li>
+                        <li>✓ 1 CNPJ cadastrado</li>
+                        <li>✓ Ordens de Serviço e histórico por placa</li>
+                        <li>✓ Orçamento automático para WhatsApp</li>
+                        <li>✓ Controle de estoque e entrada por XML</li>
+                        <li>✓ Contas a Pagar, Receber e Fluxo de Caixa</li>
+                        <li>✓ Atualizações automáticas via Alpha Smart</li>
+                    </ul>
+
+                    <a href="https://wa.me/5522981152462?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Alpha%20Garage%20-%20Plano%20Bronze%20(1%20terminal)." target="_blank" class="btn-case btn-plano">
+                        Contratar Plano Bronze
+                    </a>
+                </article>
+
+                <!-- PLANO PRATA -->
+                <article class="plano-card plano-destaque">
+                    <span class="badge-destaque">Mais Escolhido</span>
+                    <div class="plano-topo">
+                        <div class="plano-titulo-linha">
+                            <h3>Plano Prata</h3>
+                            <span class="badge-terminal badge-terminal-destaque">Até 4 Terminais</span>
+                        </div>
+                        <p class="plano-desc">Perfeito para oficinas com recepção, pátio/boxes, estoque e financeiro trabalhando juntos na rede interna.</p>
+                        <div class="plano-preco">
+                            <span class="valor">R$ 249,90</span>
+                            <span class="periodo">/mês</span>
+                        </div>
+                    </div>
+
+                    <ul class="plano-lista">
+                        <li>✓ <strong>Até 4 computadores</strong> conectados em rede</li>
+                        <li>✓ Tudo do Plano Bronze incluso</li>
+                        <li>✓ Emissão de NFS-e / NF-e e Manifesto SEFAZ</li>
+                        <li>✓ Relatórios de margem e lucro operacional</li>
+                        <li>✓ Controle de acesso e permissões por usuário</li>
+                        <li>✓ Configuração da rede local incluída</li>
+                    </ul>
+
+                    <a href="https://wa.me/5522981152462?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Alpha%20Garage%20-%20Plano%20Prata%20(at%C3%A9%204%20terminais)." target="_blank" class="btn-cta btn-plano">
+                        Contratar Plano Prata
+                    </a>
+                </article>
+
+                <!-- PLANO OURO -->
+                <article class="plano-card">
+                    <div class="plano-topo">
+                        <div class="plano-titulo-linha">
+                            <h3>Plano Ouro</h3>
+                            <span class="badge-terminal">Ilimitado</span>
+                        </div>
+                        <p class="plano-desc">Para auto centers de grande porte, redes de oficinas e operações com múltiplas lojas e CNPJs.</p>
+                        <div class="plano-preco">
+                            <span class="valor">R$ 399,90</span>
+                            <span class="periodo">/mês</span>
+                        </div>
+                    </div>
+
+                    <ul class="plano-lista">
+                        <li>✓ <strong>Terminais ilimitados</strong> na rede local</li>
+                        <li>✓ <strong>Multi-loja / Multi-CNPJ</strong> (Matriz e Filiais)</li>
+                        <li>✓ Manifesto SEFAZ separado por CNPJ</li>
+                        <li>✓ Tudo do Plano Prata incluso</li>
+                        <li>✓ Suporte técnico prioritário dedicado</li>
+                        <li>✓ Implantação assistida completa</li>
+                    </ul>
+
+                    <a href="https://wa.me/5522981152462?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Alpha%20Garage%20-%20Plano%20Ouro%20(terminais%20ilimitados)." target="_blank" class="btn-case btn-plano">
+                        Contratar Plano Ouro
+                    </a>
                 </article>
             </div>
         </section>

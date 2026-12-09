@@ -379,3 +379,150 @@ footer p {
         padding: 80px 20px;
     }
 }
+/* =========================================================
+   SEÇÃO COMERCIAL ALPHA GARAGE (PLANOS BRONZE, PRATA E OURO)
+   ========================================================= */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+#alpha-garage {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.produto-header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 50px auto;
+}
+
+.produto-header h2 {
+    margin-top: 12px;
+    margin-bottom: 14px;
+}
+
+.produto-header p {
+    color: var(--color-text-sec, #94a3b8);
+    line-height: 1.6;
+}
+
+.planos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.plano-card {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 16px;
+    padding: 32px 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plano-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.15);
+}
+
+.plano-destaque {
+    border: 2px solid #3b82f6;
+    background: linear-gradient(180deg, rgba(30, 58, 138, 0.25) 0%, rgba(15, 23, 42, 0.95) 100%);
+    box-shadow: 0 14px 35px rgba(37, 99, 235, 0.2);
+}
+
+.badge-destaque {
+    position: absolute;
+    top: -13px;
+    right: 22px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.plano-titulo-linha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.plano-titulo-linha h3 {
+    margin: 0;
+    font-size: 1.35rem;
+    color: #ffffff;
+}
+
+.badge-terminal {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(148, 163, 184, 0.15);
+    color: #cbd5e1;
+}
+
+.badge-terminal-destaque {
+    background: rgba(59, 130, 246, 0.22);
+    color: #93c5fd;
+}
+
+.plano-desc {
+    font-size: 0.92rem;
+    color: var(--color-text-sec, #94a3b8);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.plano-preco {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.plano-preco .valor {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.plano-preco .periodo {
+    font-size: 0.9rem;
+    color: var(--color-text-sec, #94a3b8);
+}
+
+.plano-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 28px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    font-size: 0.93rem;
+    color: #e2e8f0;
+}
+
+.btn-plano {
+    display: block;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
