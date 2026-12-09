@@ -1,0 +1,10 @@
+{
+  "version": "1.0.1",
+  "release_date": "2026-12-09",
+  "download_url": "https://github.com/matheusferreira-analista/alpha-garage/releases/download/v1.0.1/Alpha.Garage.Setup.1.0.1.exe",
+  "changelog": [
+    "Controle automático de terminais conectados por plano (Bronze, Prata e Ouro).",
+    "Integração com o Nexus Sync para atualização inteligente em segundo plano.",
+    "Aviso automático de novas versões na tela inicial de login."
+  ]
+}
