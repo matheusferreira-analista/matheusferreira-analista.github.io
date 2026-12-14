@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.3",
+    "version":  "1.0.4",
     "release_date":  "2026-12-14",
-    "download_url":  "https://github.com/matheusferreira-analista/matheusferreira-analista.github.io/releases/download/v1.0.3/Alpha.Garage.Setup.1.0.3.exe",
-    "sha256":  "d486ed98b27cc63587b94be9f0149ba1af3ca436e5a7fdbea62fcbc1426d4236",
+    "download_url":  "https://github.com/matheusferreira-analista/matheusferreira-analista.github.io/releases/download/v1.0.4/Alpha.Garage.Setup.1.0.4.exe",
+    "sha256":  "221a7fa5c959b476482977e54d8af8d42db1c8a41e45407df875658047de14bb",
     "changelog":  [
-                      "Backup criptografado (.agbak) com snapshot completo do banco PostgreSQL e pg_dump.",
-                      "Integracao nativa via webhook HMAC-SHA256 com o orquestrador ALPHA CODE FLOW.",
-                      "Correcao na ordem de inicializacao do middleware de eventos e auditoria SHA-256."
+                      "Enriquecimento automatico de eventos de OS com dados completos do cliente, veiculo e valor total para o ALPHA CODE FLOW.",
+                      "Idempotencia nativa por X-Event-ID e worker de reenvio automatico da fila outbox em segundo plano.",
+                      "Compatibilidade total com o motor BPMS PostgreSQL e editor visual React Flow."
                   ]
 }
