@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.2",
+    "version":  "1.0.3",
     "release_date":  "2026-12-14",
-    "download_url":  "https://github.com/matheusferreira-analista/matheusferreira-analista.github.io/releases/download/v1.0.2/Alpha.Garage.Setup.1.0.2.exe",
-    "sha256":  "9fa1274d4303ee863001a3bd37ad552bcf2edd02f68184f28c117198b98138f2",
+    "download_url":  "https://github.com/matheusferreira-analista/matheusferreira-analista.github.io/releases/download/v1.0.3/Alpha.Garage.Setup.1.0.3.exe",
+    "sha256":  "d486ed98b27cc63587b94be9f0149ba1af3ca436e5a7fdbea62fcbc1426d4236",
     "changelog":  [
                       "Backup criptografado (.agbak) com snapshot completo do banco PostgreSQL e pg_dump.",
                       "Integracao nativa via webhook HMAC-SHA256 com o orquestrador ALPHA CODE FLOW.",
-                      "Validacao criptografica da cadeia de auditoria (audit_log.jsonl)."
+                      "Correcao na ordem de inicializacao do middleware de eventos e auditoria SHA-256."
                   ]
 }
