@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.4",
+    "version":  "1.0.5",
     "release_date":  "2026-12-14",
-    "download_url":  "https://github.com/matheusferreira-analista/matheusferreira-analista.github.io/releases/download/v1.0.4/Alpha.Garage.Setup.1.0.4.exe",
-    "sha256":  "221a7fa5c959b476482977e54d8af8d42db1c8a41e45407df875658047de14bb",
+    "download_url":  "https://github.com/matheusferreira-analista/matheusferreira-analista.github.io/releases/download/v1.0.5/Alpha.Garage.Setup.1.0.5.exe",
+    "sha256":  "997a48b1f2ae0536ea53d82be85acc42350728637e822a4f09d64c041a3ee435",
     "changelog":  [
-                      "Enriquecimento automatico de eventos de OS com dados completos do cliente, veiculo e valor total para o ALPHA CODE FLOW.",
-                      "Idempotencia nativa por X-Event-ID e worker de reenvio automatico da fila outbox em segundo plano.",
-                      "Compatibilidade total com o motor BPMS PostgreSQL e editor visual React Flow."
+                      "Monitoramento automatico de estoque critico (estoque.critico) com cotacao via WhatsApp para o fornecedor padrao e SLA dinamico.",
+                      "Motor proativo de retencao preventiva (revisao.vencendo) para lembretes e veiculos com 6 meses sem retorno.",
+                      "Triagem prioritaria de orcamentos de ticket alto (orcamento.aguardando) integrada ao ALPHA CODE FLOW."
                   ]
 }
